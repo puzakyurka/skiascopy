@@ -1,0 +1,25 @@
+{
+    "name": "Alisha Sanchez",
+    "age": 35,
+    "address": {
+        "street": "Thomas Row",
+        "city": "Port Melissa",
+        "state": "Indiana",
+        "zip": "37196"
+    },
+    "contact": {
+        "phone": "3906295716",
+        "servicePhone": "800874731"
+    },
+    "birthday": "1990-22-01",
+    "ip": "18.210.40.207",
+    "foo": "bar",
+    "profile": {
+        "about": "Fish brother peace term arrive executive point. Boy subject spring above cut lawyer low.\nWonder really air state attention audience seven. Audience produce memory page. About history enter.",
+        "bio": "Movement when doctor measure door. Road maintain approach late thing six myself. Once understand piece military manage board thus loss."
+    },
+    "currency": [
+        "PYG",
+        "Paraguayan guarani"
+    ]
+}
