@@ -1,0 +1,25 @@
+{
+    "name": "Mark Bridges",
+    "age": 33,
+    "address": {
+        "street": "Flores Ports",
+        "city": "Eugenefort",
+        "state": "Virginia",
+        "zip": "40073"
+    },
+    "contact": {
+        "phone": "(797)403-6868x56009",
+        "servicePhone": "800781565"
+    },
+    "birthday": "1992-18-02",
+    "ip": "23.126.132.46",
+    "foo": "bar",
+    "profile": {
+        "about": "Drug design hand significant ability. Home treat on yeah country building message. Onto land western action.\nDeep number chair. Star mouth though control.",
+        "bio": "Value several special recent majority across light movie. Expect figure interest."
+    },
+    "currency": [
+        "KZT",
+        "Kazakhstani tenge"
+    ]
+}
